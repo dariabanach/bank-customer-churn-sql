@@ -4,7 +4,7 @@ Projekt analityczny badający zjawisko rezygnacji klientów (churn) na zbiorze *
 
 ## Dashboard (Looker Studio)
 
-* **Interaktywny raport:** [Otwórz dashboard w Looker Studio](https://datastudio.google.com/s/h3eHLHfOrGU))
+* **Interaktywny raport:** [Otwórz dashboard w Looker Studio](https://datastudio.google.com/s/h3eHLHfOrGU)
 
 ![Dashboard — Analiza odejść klientów bankowych](dashboard.jpeg)
 
@@ -16,7 +16,7 @@ Projekt analityczny badający zjawisko rezygnacji klientów (churn) na zbiorze *
 
 ## Struktura repozytorium
 
-* `churn_analysis.sql` — zapytania SQL wyliczające metryki ogólne, utracone saldo oraz rozbicie odejść m.in. według kraju i liczby produktów.
+* `analiza_churn.sql` — zapytania SQL wyliczające metryki ogólne, utracone saldo oraz rozbicie odejść m.in. według kraju i liczby produktów.
 * `Churn_Modelling.csv` — wejściowy zbiór 10 000 rekordów klientów bankowych.
 * `dashboard.jpeg` — zrzut ekranu gotowego dashboardu z Looker Studio.
 * `README.md` — podsumowanie projektu i kluczowych wyników.
